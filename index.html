@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Variable-scale map</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="map"></canvas>
+      <div id="controls">
+        <label for="ocean-compression">Сжатие океана</label>
+        <input id="ocean-compression" type="range" min="0" max="1" step="0.001" value="0" />
+        <span id="ocean-compression-value">0%</span>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
